@@ -99,6 +99,31 @@ def direct_cube_pairs(n: int) -> list[tuple[int, int]]:
     return result
 
 
+def divisors_from_factors(factors: dict[int, int]) -> list[int]:
+    divisors = [1]
+    for p, e in factors.items():
+        powers = [p**k for k in range(e + 1)]
+        divisors = [d * q for d in divisors for q in powers]
+    return sorted(divisors)
+
+
+def cube_pairs_from_factors(n: int, factors: dict[int, int]) -> list[tuple[int, int]]:
+    """Use 3*(y-x)^2 = 4*n/(x+y) - (x+y)^2 for each divisor x+y."""
+    result = []
+    for d in divisors_from_factors(factors):
+        rhs = 4 * (n // d) - d * d
+        if rhs < 0 or rhs % 3:
+            continue
+        t2 = rhs // 3
+        t = isqrt(t2)
+        if t * t != t2 or t >= d or (d - t) % 2:
+            continue
+        x, y = (d - t) // 2, (d + t) // 2
+        if x > 0 and x**3 + y**3 == n:
+            result.append((x, y))
+    return sorted(set(result))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     root = Path(__file__).parents[1]
@@ -141,7 +166,7 @@ def main() -> None:
     assert summary["square_multiplicity_three_candidates"] == []
     assert summary["solutions_below_limit"] == []
 
-    # Independent 100000-term decomposition audit.
+    # Separate 100000-term A018787 closure check.
     all_values = parse_bfile(args.all)
     endpoint = all_values[99_999]
     generated = set()
@@ -157,10 +182,11 @@ def main() -> None:
     candidate_factors = {2: 6, 3: 6, 5: 6, 7: 6, 19: 4}
     assert ROOT**2 == N0
     assert square_pair_count(N0, candidate_factors) == 3
+    assert cube_pairs_from_factors(N0, candidate_factors) == CUBE_PAIRS
     assert direct_cube_pairs(N0) == CUBE_PAIRS
     print(
-        "verified 110969 smaller primitive cubic scalings, the independent "
-        "100000-term A018787 decomposition, and exactly three square and cube "
+        "verified 110969 smaller primitive cubic scalings, the 100000-term "
+        "A018787 closure check, and exactly three square and cube "
         "representations for the candidate"
     )
 

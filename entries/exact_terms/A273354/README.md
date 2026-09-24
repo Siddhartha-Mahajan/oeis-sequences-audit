@@ -1,6 +1,7 @@
 # A273354
 
-This folder proves the exact new term
+This folder gives a self-contained primitive-scaling proof and a finite
+certificate for the exact new term
 
 ```text
 A273354(3) = 11177126654841000000.
@@ -18,6 +19,10 @@ Replay the independent verifier with:
 python3 scripts/verify_minimality_certificate.py
 ```
 
-The proof explicitly records the trust boundary: completeness uses the
-external primitive A003825 b-file, while its cubic-scaling closure is
-independently checked against all 100,000 supplied A018787 terms.
+The mathematical note proves why A003825 is exactly the primitive sequence
+needed for the reduction. Completeness of that input through the candidate is
+supplied by Uwe Hollerbach's published exhaustive scan through `2.4*10^22`,
+whose computation page provides the dataset, scanner source, and three
+verification programs. The cubic-scaling closure is additionally checked
+against all 100,000 supplied A018787 terms, whose last value is below the
+candidate.
