@@ -1,0 +1,653 @@
+{
+  "all_comparisons_passed": true,
+  "logs": {
+    "4_linear": [
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 1,
+        "count": "3",
+        "seconds": 1.958e-06,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 2,
+        "count": "10",
+        "seconds": 1.208e-06,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 3,
+        "count": "21",
+        "seconds": 1.416e-06,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 4,
+        "count": "44",
+        "seconds": 1.584e-06,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 5,
+        "count": "83",
+        "seconds": 5.833e-06,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 6,
+        "count": "218",
+        "seconds": 7.292e-06,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 7,
+        "count": "271",
+        "seconds": 3.2083e-05,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 8,
+        "count": "692",
+        "seconds": 2.2959e-05,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 9,
+        "count": "865",
+        "seconds": 0.000137209,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 10,
+        "count": "2622",
+        "seconds": 0.000124833,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 11,
+        "count": "2813",
+        "seconds": 0.000602,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 12,
+        "count": "9220",
+        "seconds": 0.000408167,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 13,
+        "count": "9735",
+        "seconds": 0.00609696,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 14,
+        "count": "35214",
+        "seconds": 0.00467358,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 15,
+        "count": "35911",
+        "seconds": 0.0196218,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 16,
+        "count": "135564",
+        "seconds": 0.0139381,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 17,
+        "count": "136899",
+        "seconds": 0.0818378,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 18,
+        "count": "533290",
+        "seconds": 0.0465675,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 19,
+        "count": "535081",
+        "seconds": 0.281844,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 20,
+        "count": "2111836",
+        "seconds": 0.14114,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 21,
+        "count": "2117023",
+        "seconds": 1.17368,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 22,
+        "count": "8418302",
+        "seconds": 0.519588,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 23,
+        "count": "8424253",
+        "seconds": 4.42725,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 24,
+        "count": "33614628",
+        "seconds": 1.95528,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 25,
+        "count": "33618943",
+        "seconds": 17.3165,
+        "nodes": 0
+      },
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 26,
+        "count": "134310150",
+        "seconds": 6.87747,
+        "nodes": 0
+      }
+    ],
+    "4_direct": [
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 1,
+        "count": "3",
+        "seconds": 5.625e-06,
+        "nodes": 4
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 2,
+        "count": "10",
+        "seconds": 3.416e-06,
+        "nodes": 14
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 3,
+        "count": "21",
+        "seconds": 5.125e-06,
+        "nodes": 37
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 4,
+        "count": "44",
+        "seconds": 8.208e-06,
+        "nodes": 88
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 5,
+        "count": "83",
+        "seconds": 1.6083e-05,
+        "nodes": 190
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 6,
+        "count": "218",
+        "seconds": 2.9959e-05,
+        "nodes": 482
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 7,
+        "count": "271",
+        "seconds": 5.0083e-05,
+        "nodes": 711
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 8,
+        "count": "692",
+        "seconds": 8.9542e-05,
+        "nodes": 1632
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 9,
+        "count": "865",
+        "seconds": 0.00209942,
+        "nodes": 2350
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 10,
+        "count": "2622",
+        "seconds": 0.000334583,
+        "nodes": 6294
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 11,
+        "count": "2813",
+        "seconds": 0.000968833,
+        "nodes": 7359
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 12,
+        "count": "9220",
+        "seconds": 0.000941584,
+        "nodes": 20888
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 13,
+        "count": "9735",
+        "seconds": 0.001207,
+        "nodes": 23680
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 14,
+        "count": "35214",
+        "seconds": 0.00667296,
+        "nodes": 77202
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 15,
+        "count": "35911",
+        "seconds": 0.00546667,
+        "nodes": 81311
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 16,
+        "count": "135564",
+        "seconds": 0.0232758,
+        "nodes": 282984
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 17,
+        "count": "136899",
+        "seconds": 0.0166375,
+        "nodes": 293526
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 18,
+        "count": "533290",
+        "seconds": 0.0554375,
+        "nodes": 1096846
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 19,
+        "count": "535081",
+        "seconds": 0.0662801,
+        "nodes": 1109649
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 20,
+        "count": "2111836",
+        "seconds": 0.216168,
+        "nodes": 4271888
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 21,
+        "count": "2117023",
+        "seconds": 0.216484,
+        "nodes": 4310858
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 22,
+        "count": "8418302",
+        "seconds": 0.828799,
+        "nodes": 16953370
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 23,
+        "count": "8424253",
+        "seconds": 0.867869,
+        "nodes": 16995571
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 24,
+        "count": "33614628",
+        "seconds": 3.30331,
+        "nodes": 67397320
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 25,
+        "count": "33618943",
+        "seconds": 3.12107,
+        "nodes": 67515184
+      },
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 26,
+        "count": "134310150",
+        "seconds": 13.6764,
+        "nodes": 269030878
+      }
+    ],
+    "5_direct": [
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 1,
+        "count": "4",
+        "seconds": 3.542e-06,
+        "nodes": 5
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 2,
+        "count": "16",
+        "seconds": 3.333e-06,
+        "nodes": 21
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 3,
+        "count": "52",
+        "seconds": 7e-06,
+        "nodes": 77
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 4,
+        "count": "144",
+        "seconds": 1.3125e-05,
+        "nodes": 233
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 5,
+        "count": "420",
+        "seconds": 3.3459e-05,
+        "nodes": 725
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 6,
+        "count": "816",
+        "seconds": 8.1583e-05,
+        "nodes": 1625
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 7,
+        "count": "1732",
+        "seconds": 0.000198125,
+        "nodes": 3893
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 8,
+        "count": "3508",
+        "seconds": 0.000423875,
+        "nodes": 8269
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 9,
+        "count": "7060",
+        "seconds": 0.00165417,
+        "nodes": 17809
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 10,
+        "count": "18640",
+        "seconds": 0.00212433,
+        "nodes": 43745
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 11,
+        "count": "24668",
+        "seconds": 0.0041575,
+        "nodes": 67993
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 12,
+        "count": "45552",
+        "seconds": 0.0162813,
+        "nodes": 126241
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 13,
+        "count": "82820",
+        "seconds": 0.0131214,
+        "nodes": 237309
+      },
+      {
+        "method": "direct",
+        "q": 5,
+        "n": 14,
+        "count": "147072",
+        "seconds": 0.0290975,
+        "nodes": 419485
+      }
+    ],
+    "5_backcheck": [
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 1,
+        "count": "4",
+        "seconds": 2.708e-06,
+        "nodes": 5
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 2,
+        "count": "16",
+        "seconds": 2.417e-06,
+        "nodes": 21
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 3,
+        "count": "52",
+        "seconds": 6.083e-06,
+        "nodes": 77
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 4,
+        "count": "144",
+        "seconds": 1.8708e-05,
+        "nodes": 233
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 5,
+        "count": "420",
+        "seconds": 5.6792e-05,
+        "nodes": 725
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 6,
+        "count": "816",
+        "seconds": 0.000157417,
+        "nodes": 1641
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 7,
+        "count": "1732",
+        "seconds": 0.00103688,
+        "nodes": 4001
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 8,
+        "count": "3508",
+        "seconds": 0.00503546,
+        "nodes": 8489
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 9,
+        "count": "7060",
+        "seconds": 0.00302417,
+        "nodes": 18797
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 10,
+        "count": "18640",
+        "seconds": 0.00816625,
+        "nodes": 44845
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 11,
+        "count": "24668",
+        "seconds": 0.0205083,
+        "nodes": 73329
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 12,
+        "count": "45552",
+        "seconds": 0.0267765,
+        "nodes": 134645
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 13,
+        "count": "82820",
+        "seconds": 0.0584515,
+        "nodes": 259101
+      },
+      {
+        "method": "backcheck",
+        "q": 5,
+        "n": 14,
+        "count": "147072",
+        "seconds": 0.169916,
+        "nodes": 452305
+      }
+    ]
+  }
+}

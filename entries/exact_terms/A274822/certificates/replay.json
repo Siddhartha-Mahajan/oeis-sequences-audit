@@ -1,0 +1,29 @@
+{
+  "sequence": "A274822",
+  "claimed": {
+    "a(4)": 1613
+  },
+  "method": "arithmetic from published A261070 row n=4 and A275924(4)=112; not a new circle enumeration",
+  "published_A261070_n4": [
+    9,
+    15,
+    15,
+    31,
+    24,
+    35,
+    44
+  ],
+  "published_A275924_4": 112,
+  "q3_split": {
+    "connected": 9,
+    "disconnected": 22
+  },
+  "values": [
+    1,
+    7,
+    66,
+    1613
+  ],
+  "n4_sum": "9*4 + 15*5 + 15*6 + 9*7 + 22*8 + 24*9 + 35*11 + 44*13 = 1613",
+  "rerun": "scripts/derive_a4.py recomputes the integer arithmetic"
+}

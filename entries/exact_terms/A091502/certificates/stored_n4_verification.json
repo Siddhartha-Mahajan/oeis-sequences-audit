@@ -1,0 +1,191 @@
+{
+  "sequence": "A091502",
+  "known_through": 3,
+  "new_index": 4,
+  "new_term": 5460617,
+  "results": [
+    {
+      "n": 1,
+      "alphabet": "ternary",
+      "total": 3,
+      "real_spectrum": 3,
+      "diagonalizable_real": 3,
+      "diagonalizable_complex": 3,
+      "repeated_matrices_double_checked": 0,
+      "all_repeated_matrices_double_checked": 0,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 1,
+      "alphabet": "binary",
+      "total": 2,
+      "real_spectrum": 2,
+      "diagonalizable_real": 2,
+      "diagonalizable_complex": 2,
+      "repeated_matrices_double_checked": 0,
+      "all_repeated_matrices_double_checked": 0,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 1,
+      "alphabet": "sign",
+      "total": 2,
+      "real_spectrum": 2,
+      "diagonalizable_real": 2,
+      "diagonalizable_complex": 2,
+      "repeated_matrices_double_checked": 0,
+      "all_repeated_matrices_double_checked": 0,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 2,
+      "alphabet": "ternary",
+      "total": 81,
+      "real_spectrum": 67,
+      "diagonalizable_real": 51,
+      "diagonalizable_complex": 65,
+      "repeated_matrices_double_checked": 19,
+      "all_repeated_matrices_double_checked": 19,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 2,
+      "alphabet": "binary",
+      "total": 16,
+      "real_spectrum": 16,
+      "diagonalizable_real": 12,
+      "diagonalizable_complex": 12,
+      "repeated_matrices_double_checked": 6,
+      "all_repeated_matrices_double_checked": 6,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 2,
+      "alphabet": "sign",
+      "total": 16,
+      "real_spectrum": 12,
+      "diagonalizable_real": 8,
+      "diagonalizable_complex": 12,
+      "repeated_matrices_double_checked": 4,
+      "all_repeated_matrices_double_checked": 4,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 3,
+      "alphabet": "ternary",
+      "total": 19683,
+      "real_spectrum": 10281,
+      "diagonalizable_real": 6225,
+      "diagonalizable_complex": 15627,
+      "repeated_matrices_double_checked": 4629,
+      "all_repeated_matrices_double_checked": 4629,
+      "charpolys_trace_checked": 5
+    },
+    {
+      "n": 3,
+      "alphabet": "binary",
+      "total": 512,
+      "real_spectrum": 460,
+      "diagonalizable_real": 268,
+      "diagonalizable_complex": 320,
+      "repeated_matrices_double_checked": 256,
+      "all_repeated_matrices_double_checked": 256,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 3,
+      "alphabet": "sign",
+      "total": 512,
+      "real_spectrum": 280,
+      "diagonalizable_real": 232,
+      "diagonalizable_complex": 464,
+      "repeated_matrices_double_checked": 88,
+      "all_repeated_matrices_double_checked": 88,
+      "charpolys_trace_checked": 1
+    },
+    {
+      "n": 4,
+      "alphabet": "ternary",
+      "total": 43046721,
+      "real_spectrum": 10403881,
+      "diagonalizable_real": 5460617,
+      "diagonalizable_complex": 36625889,
+      "repeated_matrices_double_checked": 5452489,
+      "all_repeated_matrices_double_checked": 7171257,
+      "charpolys_trace_checked": 10510
+    },
+    {
+      "n": 4,
+      "alphabet": "binary",
+      "total": 65536,
+      "real_spectrum": 43340,
+      "diagonalizable_real": 21808,
+      "diagonalizable_complex": 43892,
+      "repeated_matrices_double_checked": 26714,
+      "all_repeated_matrices_double_checked": 26834,
+      "charpolys_trace_checked": 16
+    },
+    {
+      "n": 4,
+      "alphabet": "sign",
+      "total": 65536,
+      "real_spectrum": 21104,
+      "diagonalizable_real": 9440,
+      "diagonalizable_complex": 50224,
+      "repeated_matrices_double_checked": 14768,
+      "all_repeated_matrices_double_checked": 20368,
+      "charpolys_trace_checked": 16
+    }
+  ],
+  "distinct_characteristic_polynomials": {
+    "1": 3,
+    "2": 16,
+    "3": 209,
+    "4": 8739
+  },
+  "polynomial_methods": [
+    "Fraction Euclidean gcd and Sturm chain",
+    "SymPy squarefree part and real-root count"
+  ],
+  "matrix_methods": [
+    "squarefree-part annihilation",
+    "irreducible-factor kernel dimensions",
+    "independent exhaustive Krylov rank"
+  ],
+  "independent_full_enumeration": {
+    "total": 43046721,
+    "diagonalizable_real": 5460617,
+    "diagonalizable_complex": 36625889,
+    "krylov_ranks_checked": 7171257,
+    "elapsed_seconds": 8.11259
+  },
+  "published_companion_discrepancies": [
+    {
+      "sequence": "A091470",
+      "n": 4,
+      "published": 36625153,
+      "computed": 36625889
+    }
+  ],
+  "compiler": "clang++ -O3 -std=c++20",
+  "sympy_version": "1.14.0",
+  "timings": [
+    "n=1 alphabet=ternary mode=histogram matrices=3 elapsed_seconds=0.000728291",
+    "n=1 alphabet=ternary mode=count matrices=3 elapsed_seconds=7.5666e-05",
+    "n=1 alphabet=binary mode=count matrices=2 elapsed_seconds=5.0333e-05",
+    "n=1 alphabet=sign mode=count matrices=2 elapsed_seconds=5.4125e-05",
+    "n=2 alphabet=ternary mode=histogram matrices=81 elapsed_seconds=0.000396292",
+    "n=2 alphabet=ternary mode=count matrices=81 elapsed_seconds=5.8333e-05",
+    "n=2 alphabet=binary mode=count matrices=16 elapsed_seconds=5.475e-05",
+    "n=2 alphabet=sign mode=count matrices=16 elapsed_seconds=6.725e-05",
+    "n=3 alphabet=ternary mode=histogram matrices=19683 elapsed_seconds=0.00268771",
+    "n=3 alphabet=ternary mode=count matrices=19683 elapsed_seconds=0.00236042",
+    "n=3 alphabet=binary mode=count matrices=512 elapsed_seconds=0.000190333",
+    "n=3 alphabet=sign mode=count matrices=512 elapsed_seconds=0.000236708",
+    "n=4 alphabet=ternary mode=histogram matrices=43046721 elapsed_seconds=2.48377",
+    "n=4 alphabet=ternary mode=count matrices=43046721 elapsed_seconds=5.78029",
+    "n=4 alphabet=binary mode=count matrices=65536 elapsed_seconds=0.0153615",
+    "n=4 alphabet=sign mode=count matrices=65536 elapsed_seconds=0.0118592"
+  ],
+  "full_run_elapsed_seconds": 37.38750895904377
+}

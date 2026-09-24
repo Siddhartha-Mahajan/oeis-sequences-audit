@@ -1,0 +1,11 @@
+n=2
+K=100^(n-1)=100
+max_first=1
+prefixes=1
+count=13
+checksum_sum=0x4228903911f96e32
+checksum_xor=0x785ea74fee2d8438
+first=[101,10100]
+last=[200,200]
+shards_by_first:
+1 1 13 0x4228903911f96e32 0x785ea74fee2d8438

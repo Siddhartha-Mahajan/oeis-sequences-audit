@@ -1,0 +1,22 @@
+direct enumeration, dissect.py, n_max=4, 0.0s
+
+series               terms
+grid_all             1, 1, 2, 7
+                     GATE PASS n<=4
+grid_nonaligned      1, 1, 2, 7
+                     GATE PASS n<=4
+grid_trivalent       1, 1, 2, 6
+                     GATE PASS n<=4
+grid_tri_non         1, 1, 2, 6
+                     GATE PASS n<=4
+otopo_trivalent      1, 2, 6, 24
+                     GATE PASS n<=4
+topo_prime           1, 1, 0, 0
+                     GATE PASS n<=4
+otopo_all            1, 2, 6, 25
+                     GATE PASS n<=4
+topo_all             1, 1, 2, 7
+                     GATE PASS n<=4
+
+live OEIS A049021: 1, 1, 2, 7, 23, 116, 683, 4866
+topo_all claimed:  1, 1, 2, 7

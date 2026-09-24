@@ -1,0 +1,230 @@
+{
+  "sequence": "A000157",
+  "claimed": {
+    "a(12)_digits": 1221,
+    "a(13)_digits": 2452,
+    "a(14)_digits": 4917,
+    "a(15)_digits": 9847,
+    "a(16)_digits": 19710
+  },
+  "rerun": {
+    "direct_npn_orbits": "n<=3",
+    "burnside_a000157.py": "n=1..11 against published b-file",
+    "signed_cycle_type_check.py": "n=1..16, including all five new terms"
+  },
+  "stored_not_rerun": "primary cycle-profile values for n=12..16; they match the independent rerun hashes",
+  "published_prefix": [
+    {
+      "n": 1,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 2,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 3,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 4,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 5,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 6,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 7,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 8,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 9,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 10,
+      "status": "rerun_matches_published"
+    },
+    {
+      "n": 11,
+      "status": "rerun_matches_published"
+    }
+  ],
+  "new_terms": [
+    {
+      "n": 12,
+      "status": "rerun_independent_matches_stored",
+      "digits": 1221,
+      "sha256": "a83bf6ce25b17cf972977ec24227d7e3e88ccc0143bd61445c30eea99bc985e9"
+    },
+    {
+      "n": 13,
+      "status": "rerun_independent_matches_stored",
+      "digits": 2452,
+      "sha256": "ade46de32fbbb50f49063a4d477a830241038b70521a8672e42782a53c47b237"
+    },
+    {
+      "n": 14,
+      "status": "rerun_independent_matches_stored",
+      "digits": 4917,
+      "sha256": "2f176bd76cd659847437dbda32fc118fcd5502492e4a5ca8bcf955318fe17133"
+    },
+    {
+      "n": 15,
+      "status": "rerun_independent_matches_stored",
+      "digits": 9847,
+      "sha256": "90c092070126f88e13e9df2702b4da3a9a50ee0690fcafcf9fb889c4de394e61"
+    },
+    {
+      "n": 16,
+      "status": "rerun_independent_matches_stored",
+      "digits": 19710,
+      "sha256": "6cb1ab0b3c130aa180175ac1878a8d597444f049a342c143a436dd55316a741f"
+    }
+  ],
+  "stored_hashes": [
+    {
+      "n": 12,
+      "digits": 1221,
+      "sha256": "a83bf6ce25b17cf972977ec24227d7e3e88ccc0143bd61445c30eea99bc985e9",
+      "rerun": true
+    },
+    {
+      "n": 13,
+      "digits": 2452,
+      "sha256": "ade46de32fbbb50f49063a4d477a830241038b70521a8672e42782a53c47b237",
+      "rerun": true
+    },
+    {
+      "n": 14,
+      "digits": 4917,
+      "sha256": "2f176bd76cd659847437dbda32fc118fcd5502492e4a5ca8bcf955318fe17133",
+      "rerun": true
+    },
+    {
+      "n": 15,
+      "digits": 9847,
+      "sha256": "90c092070126f88e13e9df2702b4da3a9a50ee0690fcafcf9fb889c4de394e61",
+      "rerun": true
+    },
+    {
+      "n": 16,
+      "digits": 19710,
+      "sha256": "6cb1ab0b3c130aa180175ac1878a8d597444f049a342c143a436dd55316a741f",
+      "rerun": true
+    }
+  ],
+  "direct_npn_stdout": [
+    "n=0: NPN orbits=1; A000157(n)=not indexed",
+    "n=1: NPN orbits=2; A000157(n)=1",
+    "n=2: NPN orbits=4; A000157(n)=2",
+    "n=3: NPN orbits=14; A000157(n)=7"
+  ],
+  "independent_summaries": {
+    "1": [
+      "n=1",
+      "signed_cycle_types=2",
+      "A000157_digits=1",
+      "A000157_sha256=6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    ],
+    "2": [
+      "n=2",
+      "signed_cycle_types=5",
+      "A000157_digits=1",
+      "A000157_sha256=d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+    ],
+    "3": [
+      "n=3",
+      "signed_cycle_types=10",
+      "A000157_digits=1",
+      "A000157_sha256=7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+    ],
+    "4": [
+      "n=4",
+      "signed_cycle_types=20",
+      "A000157_digits=3",
+      "A000157_sha256=f6e0a1e2ac41945a9aa7ff8a8aaa0cebc12a3bcc981a929ad5cf810a090e11ae"
+    ],
+    "5": [
+      "n=5",
+      "signed_cycle_types=36",
+      "A000157_digits=6",
+      "A000157_sha256=1ae7ab328c8646eae0e5d7978163ff27ac7aaab6a7d3600fece1a2fa21872c28"
+    ],
+    "6": [
+      "n=6",
+      "signed_cycle_types=65",
+      "A000157_digits=15",
+      "A000157_sha256=2ec7b4d3711f6e4538fa9c9a09e891feb9a233a49bbf5a304feba7a79279c9d9"
+    ],
+    "7": [
+      "n=7",
+      "signed_cycle_types=110",
+      "A000157_digits=33",
+      "A000157_sha256=1caffd594b4970aa805e0e302565d38ac5e5661541bed4499412dfa6a611f3be"
+    ],
+    "8": [
+      "n=8",
+      "signed_cycle_types=185",
+      "A000157_digits=70",
+      "A000157_sha256=381945b7b2aeb1ca6a76ae7e614e0f064400cf28c408a1b78300d3cb1abe8031"
+    ],
+    "9": [
+      "n=9",
+      "signed_cycle_types=300",
+      "A000157_digits=146",
+      "A000157_sha256=8576e67df8056c28cdba1ad05eb557f735727da0c09a0abff336e5400b244813"
+    ],
+    "10": [
+      "n=10",
+      "signed_cycle_types=481",
+      "A000157_digits=299",
+      "A000157_sha256=2e37bfd04f84545d4fc04a46c53be113586b097e84f40cd55ce0cd22ed232b6a"
+    ],
+    "11": [
+      "n=11",
+      "signed_cycle_types=752",
+      "A000157_digits=605",
+      "A000157_sha256=1cdea082f4b9193b0b87195aaf7c835f1024f690d3a97c3b0cd4dc9e2273ff00"
+    ],
+    "12": [
+      "n=12",
+      "signed_cycle_types=1165",
+      "A000157_digits=1221",
+      "A000157_sha256=a83bf6ce25b17cf972977ec24227d7e3e88ccc0143bd61445c30eea99bc985e9"
+    ],
+    "13": [
+      "n=13",
+      "signed_cycle_types=1770",
+      "A000157_digits=2452",
+      "A000157_sha256=ade46de32fbbb50f49063a4d477a830241038b70521a8672e42782a53c47b237"
+    ],
+    "14": [
+      "n=14",
+      "signed_cycle_types=2665",
+      "A000157_digits=4917",
+      "A000157_sha256=2f176bd76cd659847437dbda32fc118fcd5502492e4a5ca8bcf955318fe17133"
+    ],
+    "15": [
+      "n=15",
+      "signed_cycle_types=3956",
+      "A000157_digits=9847",
+      "A000157_sha256=90c092070126f88e13e9df2702b4da3a9a50ee0690fcafcf9fb889c4de394e61"
+    ],
+    "16": [
+      "n=16",
+      "signed_cycle_types=5822",
+      "A000157_digits=19710",
+      "A000157_sha256=6cb1ab0b3c130aa180175ac1878a8d597444f049a342c143a436dd55316a741f"
+    ]
+  }
+}

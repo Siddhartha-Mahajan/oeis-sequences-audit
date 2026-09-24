@@ -1,0 +1,23 @@
+{
+  "sequence": "A382510",
+  "claimed": {
+    "a(5)": 651594
+  },
+  "rerun": "C++ enumerator for n=2,3,4, matching 13,622,22640; witness equations",
+  "stored_not_rerun": "full n=5 scan; stored certificate count=651594 with shard checksums",
+  "n1_note": "published a(1)=1 does not match the displayed equation, since every positive 1-tuple works; n>=2 is unaffected",
+  "rerun_counts": {
+    "2": 13,
+    "3": 622,
+    "4": 22640
+  },
+  "stored_n5": {
+    "count": 651594,
+    "prefixes": 5008272,
+    "checksum_sum": "0x1b349d8900c1b531",
+    "checksum_xor": "0xaf71c4302936b829",
+    "first": "[1,1,1,100000001,10000000400000000]",
+    "last": "[125,128,135,145,250]",
+    "sha256": "983c5fbb6a35bbd47732f5af0bbfb78d5951f380d682d6effda764bb5ee45227"
+  }
+}

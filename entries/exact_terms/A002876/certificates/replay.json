@@ -1,0 +1,43 @@
+{
+  "sequences": [
+    "A002876",
+    "A002877"
+  ],
+  "claimed": {
+    "A002876(9)": 980,
+    "A002876(10)": 8804,
+    "A002877(9)": 644,
+    "A002877(10)": 7531
+  },
+  "rerun": "enumerate.py --max-n 10 with pynauty",
+  "pynauty_version": "2.8.8.1",
+  "A002876": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    36,
+    85,
+    239,
+    980,
+    8804
+  ],
+  "A002877": [
+    1,
+    1,
+    2,
+    3,
+    6,
+    13,
+    35,
+    116,
+    644,
+    7531
+  ],
+  "euler_transform_matches": true,
+  "canonical_label_vs_generator_orbits_match": true,
+  "seconds": 6.865007875021547,
+  "stored_b002876_sha256": "1d50ec78a8c1aeb93aaaa09f628ee315871d426467a6b9d598559d81d276b475",
+  "stored_b002877_sha256": "c746747b49ceb15a16391d5126ac7be982808c8386c464601be724401a8e8bd5"
+}

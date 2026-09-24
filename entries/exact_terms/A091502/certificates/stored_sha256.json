@@ -1,0 +1,14 @@
+{
+  "accepted_histogram_n4.csv": "ba87f7f49a6a6c0fd450af53aad1feed1462b38f952c7b3afa74cbf885fd1dd7",
+  "b091502.txt": "dc22ebf2c3069490a8359f4dc59d0e60d0f6edfa8b6d28cd9c8b7aeb03a16e59",
+  "characteristic_histogram_n1.csv": "af10448d1332adb98ac846aa8f956e716a29eceba3149be7ac21c54310fef29e",
+  "characteristic_histogram_n2.csv": "bf6c3ad73a538051c4db805c6e91285a10138a3d7d06f40813c838fa7e4dbbe3",
+  "characteristic_histogram_n3.csv": "57fad8f216a8c8e629cd6139b667fe244cf20206d2fb44f517c5bf5eae7dbd2a",
+  "characteristic_histogram_n4.csv": "7659312e8450e765b0241c4ff445da331a7fbe1cf73b6f1ee7ba1ecdf9d16a97",
+  "classification_n1.txt": "9271550ab41d97d92c9946db18da32386f7e53de7be3e64ddb3f1250b5c7ed94",
+  "classification_n2.txt": "ff8af07e52625430847cb6f4dd5ea7821ed917ec1ee5b945c1d7d4a94d3d733a",
+  "classification_n3.txt": "f881b1b57b2d6930024caafb3c2eb713e35da6d31370716a135c300926f21af8",
+  "classification_n4.txt": "12c274346b66735cedbd9e711471a53e7df5f12a37deb5d8d3e119c46195b5df",
+  "independent_verification.json": "dd94d01b08b02659f9b1654cebe9d7d93e636ddc963e05367ee38e101cce7a66",
+  "verification.json": "cc552b853b143b329a895b57bf13fcf6d3f4ab085e0e9c771091c48b1b6b2e4c"
+}

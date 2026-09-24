@@ -1,0 +1,25 @@
+PASS
+
+This package recomputed the following locally.
+
+Direct enumeration (dissect.py, series topo_all): n=1 through n=8.
+n=8 finished in 14.8s (total 16.7s). Under the two-minute cutoff; the stored
+source n=8 certificate was not needed.
+
+  topo_all = 1, 1, 2, 7, 23, 116, 674, 4688
+
+Local D4 fixed-point counts (fix_one.py):
+  F_flipLR       n=1..13   (n=13 classes 150108 in 407.6s)
+  F_rot180       n=1..13   (n=13 classes 28540 in 81.0s)
+  F_rot90        n=1..13   (n=13 classes 82)
+  F_transpose    n=1..13   (n=13 classes 516)
+  F_flipTB       n=1..8    pair check, equals F_flipLR
+  F_antitranspose n=1..8   pair check, equals F_transpose
+
+Burnside table through n=13 from published A181594 (embedded in
+scripts/burnside.py) plus those F_g. Terms a(9)..a(13) rest on that assembly.
+Not a second full enumeration of unoriented types.
+
+A049021 = 1, 1, 2, 7, 23, 116, 674, 4688, 35463, 289449, 2489615, 22393012, 208996834
+a(7)=674 (not 683 or 685)
+a(8)=4688 (not 4866, 4899, or 5124)

@@ -1,0 +1,133 @@
+{
+ "method": "dissect.py topo_all (and sibling series)",
+ "n_max": 4,
+ "seconds": 0.01,
+ "series": {
+  "grid_all": [
+   1,
+   1,
+   2,
+   7
+  ],
+  "grid_nonaligned": [
+   1,
+   1,
+   2,
+   7
+  ],
+  "grid_prime": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "grid_tri_non": [
+   1,
+   1,
+   2,
+   6
+  ],
+  "grid_trivalent": [
+   1,
+   1,
+   2,
+   6
+  ],
+  "max_p_plus_q": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "oriented_all": [
+   1,
+   2,
+   6,
+   25
+  ],
+  "oriented_nonaligned": [
+   1,
+   2,
+   6,
+   25
+  ],
+  "oriented_prime": [
+   1,
+   2,
+   0,
+   0
+  ],
+  "oriented_tri_non": [
+   1,
+   2,
+   6,
+   24
+  ],
+  "oriented_trivalent": [
+   1,
+   2,
+   6,
+   24
+  ],
+  "otopo_all": [
+   1,
+   2,
+   6,
+   25
+  ],
+  "otopo_nonaligned": [
+   1,
+   2,
+   6,
+   25
+  ],
+  "otopo_prime": [
+   1,
+   2,
+   0,
+   0
+  ],
+  "otopo_tri_non": [
+   1,
+   2,
+   6,
+   24
+  ],
+  "otopo_trivalent": [
+   1,
+   2,
+   6,
+   24
+  ],
+  "topo_all": [
+   1,
+   1,
+   2,
+   7
+  ],
+  "topo_nonaligned": [
+   1,
+   1,
+   2,
+   7
+  ],
+  "topo_prime": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "topo_tri_non": [
+   1,
+   1,
+   2,
+   6
+  ],
+  "topo_trivalent": [
+   1,
+   1,
+   2,
+   6
+  ]
+ }
+}

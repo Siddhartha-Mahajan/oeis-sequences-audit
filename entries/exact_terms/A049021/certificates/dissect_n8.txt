@@ -1,0 +1,31 @@
+direct enumeration, dissect.py topo_all, n_max=8, 16.7s (this packaging run)
+
+n=1   oriented 1          grid 1        topo 1        otopo 1         topo_prime 1        0.0s
+n=2   oriented 2          grid 1        topo 1        otopo 2         topo_prime 1        0.0s
+n=3   oriented 6          grid 2        topo 2        otopo 6         topo_prime 0        0.0s
+n=4   oriented 25         grid 7        topo 7        otopo 25        topo_prime 0        0.0s
+n=5   oriented 132        grid 24       topo 23       otopo 128       topo_prime 1        0.0s
+n=6   oriented 834        grid 126      topo 116      otopo 758       topo_prime 0        0.2s
+n=7   oriented 6094       grid 815      topo 674      otopo 5014      topo_prime 2        1.5s
+n=8   oriented 50290      grid 6465     topo 4688     otopo 36194     topo_prime 6        14.8s
+
+series               OEIS     terms
+grid_all             A375129  1, 1, 2, 7, 24, 126, 815, 6465
+                              GATE PASS n<=8
+grid_nonaligned      A375130  1, 1, 2, 7, 23, 119, 735, 5527
+                              GATE PASS n<=8
+grid_trivalent       A375131  1, 1, 2, 6, 22, 108, 668, 5026
+                              GATE PASS n<=8
+grid_tri_non         A375132  1, 1, 2, 6, 21, 101, 591, 4168
+                              GATE PASS n<=8
+otopo_trivalent      A342141  1, 2, 6, 24, 116, 642, 3938, 26194
+                              GATE PASS n<=8
+topo_all             A049021  1, 1, 2, 7, 23, 116, 674, 4688
+                              GATE PASS n<=8
+                              live OEIS still 1, 1, 2, 7, 23, 116, 683, 4866
+topo_prime           A340984  1, 1, 0, 0, 1, 0, 2, 6
+                              GATE PASS n<=8
+otopo_all            -        1, 2, 6, 25, 128, 758, 5014, 36194
+
+Direct topo_all agrees with the Burnside assembly through n=8.
+a(7)=674 (not 683 or 685). a(8)=4688 (not 4866, 4899, or 5124).

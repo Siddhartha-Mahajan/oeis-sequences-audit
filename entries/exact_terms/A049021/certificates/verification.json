@@ -1,0 +1,341 @@
+{
+  "sequence": "A049021",
+  "kind": "exact_terms",
+  "not_all_n": "Relation to A181594 plus local F_g, not a closed form that needs no other sequence.",
+  "live_oeis": [
+    1,
+    1,
+    2,
+    7,
+    23,
+    116,
+    683,
+    4866
+  ],
+  "terms": [
+    1,
+    1,
+    2,
+    7,
+    23,
+    116,
+    674,
+    4688,
+    35463,
+    289449,
+    2489615,
+    22393012,
+    208996834
+  ],
+  "claimed": [
+    1,
+    1,
+    2,
+    7,
+    23,
+    116,
+    674,
+    4688,
+    35463,
+    289449,
+    2489615,
+    22393012,
+    208996834
+  ],
+  "corrections": {
+    "a(7)": {
+      "claimed": 674,
+      "MSL": 683,
+      "Combes_Stesney": 685
+    },
+    "a(8)": {
+      "claimed": 4688,
+      "MSL": 4866,
+      "Stesney": 4899,
+      "Combes": 5124
+    }
+  },
+  "A181594_embedded": [
+    1,
+    2,
+    6,
+    25,
+    128,
+    758,
+    5014,
+    36194,
+    280433,
+    2303918,
+    19885534,
+    179028087,
+    1671644720
+  ],
+  "direct_method": "dissect.py topo_all",
+  "direct_n_recomputed": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "direct_certificate_n_max": 8,
+  "direct_terms": [
+    1,
+    1,
+    2,
+    7,
+    23,
+    116,
+    674,
+    4688
+  ],
+  "fixed_n_recomputed": {},
+  "fix_certificate_n_max": {
+    "flipLR": 13,
+    "rot180": 13,
+    "rot90": 13,
+    "transpose": 13,
+    "flipTB": 8,
+    "antitranspose": 8
+  },
+  "burnside_n_max": 13,
+  "burnside_rows": [
+    {
+      "n": 1,
+      "A181594": 1,
+      "F_flip": 1,
+      "F_rot180": 1,
+      "F_rot90": 1,
+      "F_diag": 1,
+      "A049021": 1,
+      "live_oeis": 1
+    },
+    {
+      "n": 2,
+      "A181594": 2,
+      "F_flip": 2,
+      "F_rot180": 2,
+      "F_rot90": 0,
+      "F_diag": 0,
+      "A049021": 1,
+      "live_oeis": 1
+    },
+    {
+      "n": 3,
+      "A181594": 6,
+      "F_flip": 4,
+      "F_rot180": 2,
+      "F_rot90": 0,
+      "F_diag": 0,
+      "A049021": 2,
+      "live_oeis": 2
+    },
+    {
+      "n": 4,
+      "A181594": 25,
+      "F_flip": 9,
+      "F_rot180": 9,
+      "F_rot90": 1,
+      "F_diag": 1,
+      "A049021": 7,
+      "live_oeis": 7
+    },
+    {
+      "n": 5,
+      "A181594": 128,
+      "F_flip": 22,
+      "F_rot180": 8,
+      "F_rot90": 2,
+      "F_diag": 0,
+      "A049021": 23,
+      "live_oeis": 23
+    },
+    {
+      "n": 6,
+      "A181594": 758,
+      "F_flip": 58,
+      "F_rot180": 50,
+      "F_rot90": 0,
+      "F_diag": 2,
+      "A049021": 116,
+      "live_oeis": 116
+    },
+    {
+      "n": 7,
+      "A181594": 5014,
+      "F_flip": 162,
+      "F_rot180": 50,
+      "F_rot90": 0,
+      "F_diag": 2,
+      "A049021": 674,
+      "live_oeis": 683
+    },
+    {
+      "n": 8,
+      "A181594": 36194,
+      "F_flip": 472,
+      "F_rot180": 346,
+      "F_rot90": 4,
+      "F_diag": 6,
+      "A049021": 4688,
+      "live_oeis": 4866
+    },
+    {
+      "n": 9,
+      "A181594": 280433,
+      "F_flip": 1425,
+      "F_rot180": 373,
+      "F_rot90": 11,
+      "F_diag": 13,
+      "A049021": 35463,
+      "live_oeis": null
+    },
+    {
+      "n": 10,
+      "A181594": 2303918,
+      "F_flip": 4422,
+      "F_rot180": 2770,
+      "F_rot90": 0,
+      "F_diag": 30,
+      "A049021": 289449,
+      "live_oeis": null
+    },
+    {
+      "n": 11,
+      "A181594": 19885534,
+      "F_flip": 14052,
+      "F_rot180": 3126,
+      "F_rot90": 0,
+      "F_diag": 78,
+      "A049021": 2489615,
+      "live_oeis": null
+    },
+    {
+      "n": 12,
+      "A181594": 179028087,
+      "F_flip": 45535,
+      "F_rot180": 24499,
+      "F_rot90": 29,
+      "F_diag": 191,
+      "A049021": 22393012,
+      "live_oeis": null
+    },
+    {
+      "n": 13,
+      "A181594": 1671644720,
+      "F_flip": 150108,
+      "F_rot180": 28540,
+      "F_rot90": 82,
+      "F_diag": 516,
+      "A049021": 208996834,
+      "live_oeis": null
+    }
+  ],
+  "direct_burnside_agree_through": 8,
+  "direct_burnside_agree": true,
+  "a9_to_a13_method": "published A181594 (Conant and Michaels) plus local D4 fixed-point counts; not a second full enumeration",
+  "pair_identities_ok": true,
+  "pair_notes": [
+    "F_flipLR = F_flipTB and F_transpose = F_antitranspose at every n present in both tables"
+  ],
+  "failures": [],
+  "seconds": 0.013,
+  "all_checks_pass": true,
+  "packaging_run": {
+    "direct_n_recomputed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "direct_n8_seconds": 14.8,
+    "direct_total_seconds": 16.7,
+    "used_stored_n8_certificate": false,
+    "F_g_recomputed": {
+      "flipLR": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "rot180": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "rot90": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "transpose": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "flipTB": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "antitranspose": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "note": "Direct n=1..8 and F_g through 13 were recomputed while packaging. Default verify.py only smokes n<=4 and assembles those certificates."
+  }
+}

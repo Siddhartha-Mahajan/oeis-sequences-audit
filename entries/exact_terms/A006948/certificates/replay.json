@@ -1,0 +1,226 @@
+{
+  "sequence": "A006948",
+  "claimed": {
+    "a(12)": 64876,
+    "a(13)": 195726,
+    "a(14)": 619266
+  },
+  "rerun": "expand and markov through n=14",
+  "values": [
+    1,
+    2,
+    4,
+    12,
+    30,
+    90,
+    244,
+    776,
+    2218,
+    6946,
+    20468,
+    64876,
+    195726,
+    619266
+  ],
+  "expand": [
+    {
+      "method": "expand",
+      "n": 1,
+      "count": 1,
+      "seconds": 0
+    },
+    {
+      "method": "expand",
+      "n": 2,
+      "count": 2,
+      "candidates": 2,
+      "seconds": 1.541e-06
+    },
+    {
+      "method": "expand",
+      "n": 3,
+      "count": 4,
+      "candidates": 6,
+      "seconds": 2.917e-06
+    },
+    {
+      "method": "expand",
+      "n": 4,
+      "count": 12,
+      "candidates": 20,
+      "seconds": 6.541e-06
+    },
+    {
+      "method": "expand",
+      "n": 5,
+      "count": 30,
+      "candidates": 56,
+      "seconds": 1.5958e-05
+    },
+    {
+      "method": "expand",
+      "n": 6,
+      "count": 90,
+      "candidates": 192,
+      "seconds": 4.8458e-05
+    },
+    {
+      "method": "expand",
+      "n": 7,
+      "count": 244,
+      "candidates": 588,
+      "seconds": 0.000113875
+    },
+    {
+      "method": "expand",
+      "n": 8,
+      "count": 776,
+      "candidates": 2020,
+      "seconds": 0.000371459
+    },
+    {
+      "method": "expand",
+      "n": 9,
+      "count": 2218,
+      "candidates": 6360,
+      "seconds": 0.0011495
+    },
+    {
+      "method": "expand",
+      "n": 10,
+      "count": 6946,
+      "candidates": 21576,
+      "seconds": 0.00386388
+    },
+    {
+      "method": "expand",
+      "n": 11,
+      "count": 20468,
+      "candidates": 69380,
+      "seconds": 0.0123962
+    },
+    {
+      "method": "expand",
+      "n": 12,
+      "count": 64876,
+      "candidates": 234420,
+      "seconds": 0.0702349
+    },
+    {
+      "method": "expand",
+      "n": 13,
+      "count": 195726,
+      "candidates": 761656,
+      "seconds": 0.312839
+    },
+    {
+      "method": "expand",
+      "n": 14,
+      "count": 619266,
+      "candidates": 2559264,
+      "seconds": 1.54376
+    }
+  ],
+  "markov": [
+    {
+      "method": "markov",
+      "n": 1,
+      "count": 1,
+      "nodes": 2,
+      "seconds": 4.58e-07
+    },
+    {
+      "method": "markov",
+      "n": 2,
+      "count": 2,
+      "nodes": 5,
+      "seconds": 3.33e-07
+    },
+    {
+      "method": "markov",
+      "n": 3,
+      "count": 4,
+      "nodes": 14,
+      "seconds": 1.25e-06
+    },
+    {
+      "method": "markov",
+      "n": 4,
+      "count": 12,
+      "nodes": 47,
+      "seconds": 5e-06
+    },
+    {
+      "method": "markov",
+      "n": 5,
+      "count": 30,
+      "nodes": 164,
+      "seconds": 2.0583e-05
+    },
+    {
+      "method": "markov",
+      "n": 6,
+      "count": 90,
+      "nodes": 619,
+      "seconds": 8.6959e-05
+    },
+    {
+      "method": "markov",
+      "n": 7,
+      "count": 244,
+      "nodes": 2418,
+      "seconds": 0.000383667
+    },
+    {
+      "method": "markov",
+      "n": 8,
+      "count": 776,
+      "nodes": 9981,
+      "seconds": 0.00173187
+    },
+    {
+      "method": "markov",
+      "n": 9,
+      "count": 2218,
+      "nodes": 42728,
+      "seconds": 0.00636083
+    },
+    {
+      "method": "markov",
+      "n": 10,
+      "count": 6946,
+      "nodes": 191895,
+      "seconds": 0.0354872
+    },
+    {
+      "method": "markov",
+      "n": 11,
+      "count": 20468,
+      "nodes": 899592,
+      "seconds": 0.191277
+    },
+    {
+      "method": "markov",
+      "n": 12,
+      "count": 64876,
+      "nodes": 4420893,
+      "seconds": 1.00278
+    },
+    {
+      "method": "markov",
+      "n": 13,
+      "count": 195726,
+      "nodes": 22725208,
+      "seconds": 5.29071
+    },
+    {
+      "method": "markov",
+      "n": 14,
+      "count": 619266,
+      "nodes": 122292521,
+      "seconds": 31.7466
+    }
+  ],
+  "stored_bfile_sha256": "a27180f25f5f217f89430f2b32c1fd279607b8f461e6cb1aee96d379d013fcc0",
+  "replay_bfile_sha256": "a27180f25f5f217f89430f2b32c1fd279607b8f461e6cb1aee96d379d013fcc0"
+}

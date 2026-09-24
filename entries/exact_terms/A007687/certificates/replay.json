@@ -1,0 +1,234 @@
+{
+  "sequences": [
+    "A007687",
+    "A007688"
+  ],
+  "rerun": {
+    "A007687": "linear and direct through n=26, including the new terms",
+    "A007688": "direct and backcheck through n=14, including the new terms"
+  },
+  "stored_not_rerun": "none of the claimed terms; stored b-files are the original two-method logs",
+  "claimed_A007687_n20_n26": [
+    2111836,
+    2117023,
+    8418302,
+    8424253,
+    33614628,
+    33618943,
+    134310150
+  ],
+  "claimed_A007688_n11_n14": [
+    24668,
+    45552,
+    82820,
+    147072
+  ],
+  "stored_b007687_sha256": "55f6ab7fa38dd4747b2c6c984f2b4f8a40a93cf3e39e85229137169628aa1ba4",
+  "stored_b007688_sha256": "3d4a4f085c9310e69fb5481223cc71d5cbf8f8f673b5451d8828b011cc2a8f54",
+  "q4_linear_n20_n26": [
+    {
+      "method": "linear",
+      "q": 4,
+      "n": 20,
+      "count": "2111836",
+      "seconds": 0.103004,
+      "nodes": 0
+    },
+    {
+      "method": "linear",
+      "q": 4,
+      "n": 21,
+      "count": "2117023",
+      "seconds": 0.794563,
+      "nodes": 0
+    },
+    {
+      "method": "linear",
+      "q": 4,
+      "n": 22,
+      "count": "8418302",
+      "seconds": 0.353276,
+      "nodes": 0
+    },
+    {
+      "method": "linear",
+      "q": 4,
+      "n": 23,
+      "count": "8424253",
+      "seconds": 2.80897,
+      "nodes": 0
+    },
+    {
+      "method": "linear",
+      "q": 4,
+      "n": 24,
+      "count": "33614628",
+      "seconds": 1.19936,
+      "nodes": 0
+    },
+    {
+      "method": "linear",
+      "q": 4,
+      "n": 25,
+      "count": "33618943",
+      "seconds": 11.156,
+      "nodes": 0
+    },
+    {
+      "method": "linear",
+      "q": 4,
+      "n": 26,
+      "count": "134310150",
+      "seconds": 4.42813,
+      "nodes": 0
+    }
+  ],
+  "q4_direct_n20_n26": [
+    {
+      "method": "direct",
+      "q": 4,
+      "n": 20,
+      "count": "2111836",
+      "seconds": 0.145037,
+      "nodes": 4271888
+    },
+    {
+      "method": "direct",
+      "q": 4,
+      "n": 21,
+      "count": "2117023",
+      "seconds": 0.137986,
+      "nodes": 4310858
+    },
+    {
+      "method": "direct",
+      "q": 4,
+      "n": 22,
+      "count": "8418302",
+      "seconds": 0.574299,
+      "nodes": 16953370
+    },
+    {
+      "method": "direct",
+      "q": 4,
+      "n": 23,
+      "count": "8424253",
+      "seconds": 0.548821,
+      "nodes": 16995571
+    },
+    {
+      "method": "direct",
+      "q": 4,
+      "n": 24,
+      "count": "33614628",
+      "seconds": 2.26,
+      "nodes": 67397320
+    },
+    {
+      "method": "direct",
+      "q": 4,
+      "n": 25,
+      "count": "33618943",
+      "seconds": 2.15467,
+      "nodes": 67515184
+    },
+    {
+      "method": "direct",
+      "q": 4,
+      "n": 26,
+      "count": "134310150",
+      "seconds": 8.97334,
+      "nodes": 269030878
+    }
+  ],
+  "q5_direct_n11_n14": [
+    {
+      "method": "direct",
+      "q": 5,
+      "n": 11,
+      "count": "24668",
+      "seconds": 0.00381175,
+      "nodes": 67993
+    },
+    {
+      "method": "direct",
+      "q": 5,
+      "n": 12,
+      "count": "45552",
+      "seconds": 0.00700125,
+      "nodes": 126241
+    },
+    {
+      "method": "direct",
+      "q": 5,
+      "n": 13,
+      "count": "82820",
+      "seconds": 0.0124654,
+      "nodes": 237309
+    },
+    {
+      "method": "direct",
+      "q": 5,
+      "n": 14,
+      "count": "147072",
+      "seconds": 0.0229058,
+      "nodes": 419485
+    }
+  ],
+  "q5_backcheck_n11_n14": [
+    {
+      "method": "backcheck",
+      "q": 5,
+      "n": 11,
+      "count": "24668",
+      "seconds": 0.0108185,
+      "nodes": 73329
+    },
+    {
+      "method": "backcheck",
+      "q": 5,
+      "n": 12,
+      "count": "45552",
+      "seconds": 0.0211458,
+      "nodes": 134645
+    },
+    {
+      "method": "backcheck",
+      "q": 5,
+      "n": 13,
+      "count": "82820",
+      "seconds": 0.0373246,
+      "nodes": 259101
+    },
+    {
+      "method": "backcheck",
+      "q": 5,
+      "n": 14,
+      "count": "147072",
+      "seconds": 0.0723314,
+      "nodes": 452305
+    }
+  ],
+  "small_n8": {
+    "linear": [
+      {
+        "method": "linear",
+        "q": 4,
+        "n": 8,
+        "count": "692",
+        "seconds": 7.5791e-05,
+        "nodes": 0
+      }
+    ],
+    "direct": [
+      {
+        "method": "direct",
+        "q": 4,
+        "n": 8,
+        "count": "692",
+        "seconds": 7.2958e-05,
+        "nodes": 1632
+      }
+    ]
+  }
+}

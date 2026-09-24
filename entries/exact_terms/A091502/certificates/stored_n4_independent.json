@@ -1,0 +1,7 @@
+{
+  "total": 43046721,
+  "diagonalizable_real": 5460617,
+  "diagonalizable_complex": 36625889,
+  "krylov_ranks_checked": 7171257,
+  "elapsed_seconds": 8.11259
+}

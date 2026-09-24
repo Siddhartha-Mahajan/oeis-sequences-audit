@@ -1,0 +1,22 @@
+{
+  "sequence": "A285995",
+  "claimed": {
+    "a(5)": 16931
+  },
+  "formula_on_live_page": "A285995(n) = A250001(n) - A000081(n+1)",
+  "published_inputs": {
+    "A250001(5)": 16951,
+    "A000081(6)": 20
+  },
+  "arithmetic": "16951 - 20 = 16931",
+  "values_0_to_5": [
+    0,
+    0,
+    1,
+    10,
+    164,
+    16931
+  ],
+  "rerun": "scripts/missing_term.py applies the already-published formula to published inputs",
+  "not_claimed": "no new formula"
+}

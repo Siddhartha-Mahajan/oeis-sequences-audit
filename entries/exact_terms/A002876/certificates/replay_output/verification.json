@@ -1,0 +1,383 @@
+{
+  "A002876": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    36,
+    85,
+    239,
+    980,
+    8804
+  ],
+  "A002877": [
+    1,
+    1,
+    2,
+    3,
+    6,
+    13,
+    35,
+    116,
+    644,
+    7531
+  ],
+  "generation": [
+    {
+      "points": 2,
+      "count": 1,
+      "candidates": 1,
+      "connected": 0
+    },
+    {
+      "points": 3,
+      "count": 2,
+      "candidates": 2,
+      "connected": 1
+    },
+    {
+      "points": 4,
+      "count": 3,
+      "candidates": 6,
+      "connected": 1
+    },
+    {
+      "points": 5,
+      "count": 5,
+      "candidates": 17,
+      "connected": 2
+    },
+    {
+      "points": 6,
+      "count": 10,
+      "candidates": 59,
+      "connected": 4
+    },
+    {
+      "points": 7,
+      "count": 24,
+      "candidates": 275,
+      "connected": 13
+    },
+    {
+      "points": 8,
+      "count": 69,
+      "candidates": 1489,
+      "connected": 42
+    },
+    {
+      "points": 9,
+      "count": 384,
+      "candidates": 10374,
+      "connected": 308
+    },
+    {
+      "points": 10,
+      "count": 5250,
+      "candidates": 127689,
+      "connected": 4845
+    }
+  ],
+  "by_weight_and_points": [
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 1,
+        "connected": 0
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 1,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 2,
+        "connected": 1
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 2,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 2,
+        "connected": 1
+      },
+      {
+        "points": 4,
+        "total": 3,
+        "connected": 1
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 2,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 4,
+        "connected": 2
+      },
+      {
+        "points": 4,
+        "total": 4,
+        "connected": 1
+      },
+      {
+        "points": 5,
+        "total": 5,
+        "connected": 2
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 3,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 6,
+        "connected": 3
+      },
+      {
+        "points": 4,
+        "total": 8,
+        "connected": 2
+      },
+      {
+        "points": 5,
+        "total": 8,
+        "connected": 3
+      },
+      {
+        "points": 6,
+        "total": 10,
+        "connected": 4
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 3,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 8,
+        "connected": 4
+      },
+      {
+        "points": 4,
+        "total": 13,
+        "connected": 3
+      },
+      {
+        "points": 5,
+        "total": 18,
+        "connected": 7
+      },
+      {
+        "points": 6,
+        "total": 18,
+        "connected": 7
+      },
+      {
+        "points": 7,
+        "total": 24,
+        "connected": 13
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 4,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 10,
+        "connected": 5
+      },
+      {
+        "points": 4,
+        "total": 21,
+        "connected": 5
+      },
+      {
+        "points": 5,
+        "total": 31,
+        "connected": 12
+      },
+      {
+        "points": 6,
+        "total": 46,
+        "connected": 19
+      },
+      {
+        "points": 7,
+        "total": 57,
+        "connected": 32
+      },
+      {
+        "points": 8,
+        "total": 69,
+        "connected": 42
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 4,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 14,
+        "connected": 7
+      },
+      {
+        "points": 4,
+        "total": 28,
+        "connected": 6
+      },
+      {
+        "points": 5,
+        "total": 55,
+        "connected": 22
+      },
+      {
+        "points": 6,
+        "total": 91,
+        "connected": 40
+      },
+      {
+        "points": 7,
+        "total": 161,
+        "connected": 95
+      },
+      {
+        "points": 8,
+        "total": 242,
+        "connected": 165
+      },
+      {
+        "points": 9,
+        "total": 384,
+        "connected": 308
+      }
+    ],
+    [
+      {
+        "points": 1,
+        "total": 1,
+        "connected": 1
+      },
+      {
+        "points": 2,
+        "total": 5,
+        "connected": 0
+      },
+      {
+        "points": 3,
+        "total": 16,
+        "connected": 8
+      },
+      {
+        "points": 4,
+        "total": 41,
+        "connected": 9
+      },
+      {
+        "points": 5,
+        "total": 84,
+        "connected": 34
+      },
+      {
+        "points": 6,
+        "total": 173,
+        "connected": 77
+      },
+      {
+        "points": 7,
+        "total": 364,
+        "connected": 222
+      },
+      {
+        "points": 8,
+        "total": 838,
+        "connected": 607
+      },
+      {
+        "points": 9,
+        "total": 2032,
+        "connected": 1728
+      },
+      {
+        "points": 10,
+        "total": 5250,
+        "connected": 4845
+      }
+    ]
+  ],
+  "seconds": 6.865007875021547,
+  "nauty_version": "2.8.8.1",
+  "euler_transform_matches": true,
+  "canonical_label_vs_generator_orbits_match": true
+}

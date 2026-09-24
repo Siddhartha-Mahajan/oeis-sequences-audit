@@ -1,0 +1,12 @@
+PASS
+A049021: 1, 1, 2, 7, 23, 116, 674, 4688, 35463, 289449, 2489615, 22393012, 208996834
+live OEIS still: 1, 1, 2, 7, 23, 116, 683, 4866
+a(7)=674 (not 683 or 685)
+a(8)=4688 (not 4866, 4899, or 5124)
+this invocation recomputed dissect n: [1, 2, 3, 4]
+this invocation recomputed F_g: {}
+direct certificate n_max: 8
+F_g certificate n_max: {'flipLR': 13, 'rot180': 13, 'rot90': 13, 'transpose': 13, 'flipTB': 8, 'antitranspose': 8}
+Burnside n_max: 13
+direct agrees with Burnside through n=8: yes
+a(9)..a(13) method: published A181594 plus local F_g; not a second full enumeration

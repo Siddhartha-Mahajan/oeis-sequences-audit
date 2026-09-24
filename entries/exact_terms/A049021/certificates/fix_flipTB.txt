@@ -1,0 +1,10 @@
+# subgroup flipTB = (0, 2)  diag=False
+# n    grids        classes      seconds
+  1    1            1            0.0
+  2    2            2            0.0
+  3    4            4            0.0
+  4    9            9            0.0
+  5    22           22           0.0
+  6    58           58           0.0
+  7    164          162          0.1
+  8    490          472          0.2

@@ -1,0 +1,37 @@
+{
+  "sequence": "A091502",
+  "claimed": {
+    "a(4)": 5460617
+  },
+  "rerun": {
+    "stdlib_python": "n=1,2,3 from scratch, reproducing 3,51,6225",
+    "enumerate.cpp": "n=3 histogram of 19683 matrices and n=3 count using stored classifications"
+  },
+  "stored_not_rerun": "full n=4 scans of 3^16 matrices; stored verification and independent counts both give 5460617",
+  "companion_note": "A091470(4) disagreement 36625889 vs published 36625153 is recorded in the stored logs and is not treated as a proved correction",
+  "stdlib": {
+    "1": 3,
+    "2": 51,
+    "3": 6225
+  },
+  "cpp_n3": {
+    "n": 3,
+    "alphabet": "ternary",
+    "total": 19683,
+    "real_spectrum": 10281,
+    "diagonalizable_real": 6225,
+    "diagonalizable_complex": 15627,
+    "repeated_matrices_double_checked": 4629,
+    "all_repeated_matrices_double_checked": 4629,
+    "charpolys_trace_checked": 5
+  },
+  "stored_n4_real": 5460617,
+  "stored_n4_complex_not_a_correction": {
+    "computed_in_stored_logs": 36625889,
+    "published_A091470_4": 36625153,
+    "status": "unresolved companion discrepancy, not claimed here"
+  },
+  "stored_n4_verification_sha256": "cc552b853b143b329a895b57bf13fcf6d3f4ab085e0e9c771091c48b1b6b2e4c",
+  "stored_n4_independent_sha256": "dd94d01b08b02659f9b1654cebe9d7d93e636ddc963e05367ee38e101cce7a66",
+  "b091502_sha256": "dc22ebf2c3069490a8359f4dc59d0e60d0f6edfa8b6d28cd9c8b7aeb03a16e59"
+}
