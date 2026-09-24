@@ -1,0 +1,23 @@
+{
+  "status": "all checks passed",
+  "method": "binomial Bernoulli recurrence modulo each prime",
+  "irregular_primes_at_most_1229": 74,
+  "six_prime_positions": {
+    "37": 1,
+    "149": 7,
+    "233": 9,
+    "307": 15,
+    "467": 27,
+    "1229": 74
+  },
+  "first_four_minima": [
+    16,
+    196,
+    7504,
+    250379
+  ],
+  "witness_digits": 184,
+  "witness_conditions_passed": 73,
+  "witness_fails_at": 1229,
+  "all_73_minima_independently_verified": false
+}
