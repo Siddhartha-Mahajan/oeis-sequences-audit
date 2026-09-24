@@ -22,6 +22,14 @@ Repository: <https://github.com/Siddhartha-Mahajan/oeis-sequences-audit>
 | [A006545](entries/all_n/A006545/MANUSCRIPT.md) | exact ordinary generating function for stable unlabeled unicyclic graphs | structural transposition classification and three independent graph checks |
 | [A000530](entries/all_n/A000530/MANUSCRIPT.md) | finite binomial-sum formula | independent exact state DP through `n=50` and literal brute force |
 | [A003167](entries/all_n/A003167/MANUSCRIPT.md) | exact finite Egyptian-fraction recursion; `a(7)=155068098` | 262 disjoint branch certificates and independent rational recursion |
+| [A054560](entries/all_n/A054560/MANUSCRIPT.md) | complete binomial formulas for A054560, A054561, and A054562 | ordered birth histories and an independent nauty enumeration of all support sizes |
+| [A007835](entries/all_n/A007835/MANUSCRIPT.md) | exact multiset formula for directed-tree degree pairs; the published DATA is this count, while a strict set reading first differs at `n=7` (`119` against `a(7)=124`) | coefficient expansion and oriented Prüfer trees through `n=7` |
+| [A006068](entries/all_n/A006068/MANUSCRIPT.md) | Kurkov's 2023 identity holds for every `n>0` | bitwise prefix-XOR proof and exhaustive check through `2^20` |
+| [A006063](entries/all_n/A006063/MANUSCRIPT.md) | a cube-sum permutation exists for every `n>=173`, hence `a(k)=k+124` for `k>=49` | 1108 matching certificates, 5631 interval certificates, and overlapping-interval induction |
+| [A132297](entries/all_n/A132297/MANUSCRIPT.md) | Barker's closed form for A132297; Eulerian characterisation of A132298-A132300 | brute strings, Eulerian vectors, and the quadratic formula |
+| [A001851](entries/all_n/A001851/MANUSCRIPT.md) | ordinary generating function for total tree diameter, and the same `P_d` for A034853 | published 30-term gate, A000055 partition check, and small Prüfer/AHU check |
+| [A180772](entries/all_n/A180772/MANUSCRIPT.md) | one pair-multiplicity formula for A180772-A180799; A180772 and A180783 already had Alekseyev formulas | arithmetic/direct pair gate and integer column DP |
+| [A006219](entries/all_n/A006219/MANUSCRIPT.md) | RSK formulas for A006219, A006220, and the triangle A224652 through `n=30` | two tableau methods and the published prefixes through row 13 |
 
 ## All-$n$ bounds
 
@@ -34,12 +42,27 @@ a(n+1) >= ((3^(n-1)+1)/2)*a(n),
 
 hence `a(8)>=78321920095`.
 
+## Found finite sequences
+
+| Entry | Result | Certificate |
+|---|---|---|
+| [A093060](entries/found_finite/A093060/MANUSCRIPT.md) | exactly 73 terms, then empty | six-prime obstruction, 184-digit witness, and CRT minima |
+
 ## Exact terms and corrections
 
 | Entry | Result | Certificate |
 |---|---|---|
 | [A001072](entries/exact_terms/A001072/MANUSCRIPT.md) | `a(15)=41142` | complete ear generation, direct verifier, and nauty hash |
-| [A002887](entries/exact_terms/A002887/MANUSCRIPT.md) | corrected `a(5)=48`; exact values through `a(10)` | exhaustive cutting-center profiles and explicit trees |
+| [A002887](entries/exact_terms/A002887/MANUSCRIPT.md) | corrected `a(5)=48`; exact values through `a(14)` | Python profiles through `a(10)`; two C++ engines and verified trees through `a(14)` |
+| [A049021](entries/exact_terms/A049021/MANUSCRIPT.md) | `a(7)=674`, `a(8)=4688`, then five new terms through `a(13)` | direct dissections through `n=8` and Burnside from published A181594 |
+| [A000157](entries/exact_terms/A000157/MANUSCRIPT.md) | `a(12)` through `a(16)` as half of A000370 | two Burnside programs and an independent signed-cycle check |
+| [A007687](entries/exact_terms/A007687/MANUSCRIPT.md) | A007687 through `n=26` and A007688 through `n=14` | two C++ counters for each modulus |
+| [A006948](entries/exact_terms/A006948/MANUSCRIPT.md) | `a(12)=64876`, `a(13)=195726`, `a(14)=619266` | expansion counter and Markov-graph counter |
+| [A002876](entries/exact_terms/A002876/MANUSCRIPT.md) | A002876 `a(9)=980`, `a(10)=8804`; A002877 `a(9)=644`, `a(10)=7531` | complete weighted-space enumerator with pynauty |
+| [A091502](entries/exact_terms/A091502/MANUSCRIPT.md) | `a(4)=5460617` | two integer enumerators; `n=3` is rerun here, `n=4` is the stored dual certificate |
+| [A274822](entries/exact_terms/A274822/MANUSCRIPT.md) | `a(4)=1613` | arithmetic from the published A261070 row and A275924, not a new circle search |
+| [A382510](entries/exact_terms/A382510/MANUSCRIPT.md) | `a(5)=651594` | divisor identity; `n=2..4` rerun, `n=5` stored certificate |
+| [A285995](entries/exact_terms/A285995/MANUSCRIPT.md) | DATA term `a(5)=16931` | the live identity `A250001(n)-A000081(n+1)` with published `16951-20` |
 | [A075099](entries/exact_terms/A075099/MANUSCRIPT.md) | `a(7),...,a(10)=151,276,556,1066`; separated exact value `a(12)=4171` | exact MILP with matching global bounds; independent program checks |
 | [A273354](entries/exact_terms/A273354/MANUSCRIPT.md) | `a(3)=11177126654841000000` | exact representations and exhaustive minimality certificate |
 | [A323560](entries/exact_terms/A323560/MANUSCRIPT.md) | `a(19)=36001752` | exact exhaustive enumeration |
@@ -72,8 +95,9 @@ certificates are listed in `requirements.txt`.
 python3 -m pip install -r requirements.txt
 ```
 
-C++ programs use C++20. Entry notes distinguish quick certificate checks from
-long exhaustive regenerations. To verify every packaged file after extraction:
+C++ programs use C++20. A054560 and A002876 also need `pynauty`. Entry notes
+distinguish quick certificate checks from long exhaustive regenerations. To
+verify every packaged file after extraction:
 
 ```bash
 sha256sum -c MANIFEST.sha256
