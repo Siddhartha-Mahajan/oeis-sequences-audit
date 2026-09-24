@@ -1,0 +1,18 @@
+{
+  "sequence": "A006063",
+  "matching_certificates_validated": 1108,
+  "matching_range": [
+    173,
+    5900
+  ],
+  "interval_certificates_validated": 5631,
+  "interval_certificate_scope": [
+    178,
+    6911
+  ],
+  "finite_sizes_covered_by_either_certificate": 6739,
+  "induction_base_polynomial_value": 220,
+  "induction_forward_difference_at_24": 1651,
+  "all_finite_and_inductive_checks_pass": true,
+  "conclusion": "cube-sum permutations exist for every n >= 173"
+}

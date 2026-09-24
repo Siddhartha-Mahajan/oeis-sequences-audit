@@ -1,0 +1,22 @@
+{
+  "sequence": "A006068",
+  "claim": "A006068(n) = A006068(A053645(A063946(n))) + A053644(n) for n > 0, with a(0) = 0",
+  "published_prefix": [
+    0,
+    1,
+    3,
+    2,
+    7,
+    6,
+    4,
+    5
+  ],
+  "published_prefix_matches": true,
+  "identity_checked_n": [
+    1,
+    1048576
+  ],
+  "instances_tested": 1048576,
+  "failures": [],
+  "all_checks_pass": true
+}

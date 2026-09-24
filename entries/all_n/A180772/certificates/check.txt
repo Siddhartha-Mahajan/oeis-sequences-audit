@@ -1,0 +1,6 @@
+pair-multiplicity arithmetic/direct gate: PASS (n <= 120)
+A180772--A180781 column gates: PASS (10 sequences)
+A180783--A180792 column gates: PASS (10 sequences)
+A180794--A180799 column gates: PASS (6 sequences)
+A180782, A180793 table antidiagonals: PASS
+GATE PASS

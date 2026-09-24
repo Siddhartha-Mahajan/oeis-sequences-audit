@@ -1,0 +1,30 @@
+{
+  "sequence": "A006063",
+  "theorem": "a cube-sum permutation exists for every n >= 173",
+  "finite_range": [
+    173,
+    5900
+  ],
+  "finite_sizes_with_interval_reversal_construction": 4620,
+  "finite_sizes_requiring_matching_certificates": 1108,
+  "matching_certificate_file": "cube_matching_certificates_173_5900.jsonl.gz",
+  "matching_certificate_sha256": "42a8dc22b004e467b37eb4a0964605b9f88719967d4e304a08152825122429e5",
+  "interval_certificates_total": 5631,
+  "interval_certificate_scope": [
+    178,
+    6911
+  ],
+  "combined_finite_certificate_scope": [
+    173,
+    6911
+  ],
+  "contiguous_induction_base_range": [
+    5901,
+    6911
+  ],
+  "interval_certificate_file": "interval_reversal_certificates_173_6911.tsv",
+  "interval_certificate_sha256": "0fb87aae91d5531daeb0658eff6edee28495944c5efe0085461590fb956ae980",
+  "infinite_induction_starts": 6912,
+  "induction_cube_index_starts": 24,
+  "generator_checks_pass": true
+}

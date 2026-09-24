@@ -1,0 +1,99 @@
+brute k=2 n= 2:      4  published      4  ok
+brute k=2 n= 3:      7  published      7  ok
+brute k=2 n= 4:     12  published     12  ok
+brute k=2 n= 5:     18  published     18  ok
+brute k=2 n= 6:     26  published     26  ok
+brute k=2 n= 7:     35  published     35  ok
+brute k=2 n= 8:     46  published     46  ok
+brute k=2 n= 9:     58  published     58  ok
+brute k=2 n=10:     72  published     72  ok
+brute k=2 n=11:     87  published     87  ok
+brute k=2 n=12:    104  published    104  ok
+brute k=2 n=13:    122  published    122  ok
+brute k=2 n=14:    142  published    142  ok
+brute k=2 n=15:    163  published    163  ok
+brute k=2 n=16:    186  published    186  ok
+brute k=2 n=17:    210  published    210  ok
+
+brute k=3 n= 3:      8  published      8  ok
+brute k=3 n= 4:     15  published     15  ok
+brute k=3 n= 5:     28  published     28  ok
+brute k=3 n= 6:     52  published     52  ok
+brute k=3 n= 7:     92  published     92  ok
+brute k=3 n= 8:    151  published    151  ok
+brute k=3 n= 9:    240  published    240  ok
+brute k=3 n=10:    363  published    363  ok
+brute k=3 n=11:    532  published    532  ok
+brute k=3 n=12:    757  published    757  ok
+brute k=3 n=13:   1048  published   1048  ok
+brute k=3 n=14:   1416  published   1416  ok
+brute k=3 n=15:   1880  published   1880  ok
+brute k=3 n=16:   2449  published   2449  ok
+brute k=3 n=17:   3140  published   3140  ok
+
+euler k=3 n= 3:      8  published      8  ok
+euler k=3 n= 4:     15  published     15  ok
+euler k=3 n= 5:     28  published     28  ok
+euler k=3 n= 6:     52  published     52  ok
+euler k=3 n= 7:     92  published     92  ok
+euler k=3 n= 8:    151  published    151  ok
+euler k=3 n= 9:    240  published    240  ok
+euler k=3 n=10:    363  published    363  ok
+euler k=3 n=11:    532  published    532  ok
+euler k=3 n=12:    757  published    757  ok
+euler k=3 n=13:   1048  published   1048  ok
+euler k=3 n=14:   1416  published   1416  ok
+
+brute k=4 n= 4:     16  published     16  ok
+brute k=4 n= 5:     31  published     31  ok
+brute k=4 n= 6:     60  published     60  ok
+brute k=4 n= 7:    118  published    118  ok
+brute k=4 n= 8:    230  published    230  ok
+brute k=4 n= 9:    436  published    436  ok
+brute k=4 n=10:    810  published    810  ok
+brute k=4 n=11:   1450  published   1450  ok
+brute k=4 n=12:   2520  published   2520  ok
+brute k=4 n=13:   4256  published   4256  ok
+brute k=4 n=14:   6990  published   6990  ok
+brute k=4 n=15:  11176  published  11176  ok
+brute k=4 n=16:  17486  published  17486  ok
+brute k=4 n=17:  26731  published  26731  ok
+
+brute k=5 n= 5:     32  published     32  ok
+brute k=5 n= 6:     63  published     63  ok
+brute k=5 n= 7:    124  published    124  ok
+brute k=5 n= 8:    246  published    246  ok
+brute k=5 n= 9:    488  published    488  ok
+brute k=5 n=10:    966  published    966  ok
+brute k=5 n=11:   1900  published   1900  ok
+brute k=5 n=12:   3686  published   3686  ok
+brute k=5 n=13:   7086  published   7086  ok
+brute k=5 n=14:  13400  published  13400  ok
+brute k=5 n=15:  24982  published  24982  ok
+brute k=5 n=16:  45847  published  45847  ok
+brute k=5 n=17:  82906  published  82906  ok
+
+euler k=2 n= 2:      4  published      4  ok
+euler k=2 n= 3:      7  published      7  ok
+euler k=2 n= 4:     12  published     12  ok
+euler k=2 n= 5:     18  published     18  ok
+euler k=2 n= 6:     26  published     26  ok
+euler k=2 n= 7:     35  published     35  ok
+euler k=2 n= 8:     46  published     46  ok
+euler k=2 n= 9:     58  published     58  ok
+euler k=2 n=10:     72  published     72  ok
+euler k=2 n=11:     87  published     87  ok
+euler k=2 n=12:    104  published    104  ok
+euler k=2 n=13:    122  published    122  ok
+euler k=2 n=14:    142  published    142  ok
+euler k=2 n=15:    163  published    163  ok
+euler k=2 n=16:    186  published    186  ok
+euler k=2 n=17:    210  published    210  ok
+euler k=2 n=18:    236  published    236  ok
+euler k=2 n=19:    263  published    263  ok
+euler k=2 n=20:    292  published    292  ok
+
+closed form vs Eulerian count, n = 2..70: all agree
+closed form vs published terms: all 19 agree
+
+GATE PASS
